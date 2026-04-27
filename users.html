@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users List | NextGen Portal</title>
+    <meta name="description" content="View all registered users in the NextGen portal.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="list-container">
+        <div class="card" style="max-width: 100%;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                <div>
+                    <h1>Registered Users</h1>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Management directory</p>
+                </div>
+                <a href="index.html" class="link-btn" style="margin: 0; padding: 0.5rem 1rem; border: 1px solid var(--glass-border); border-radius: 8px;">+ Add New</a>
+            </div>
+
+            <div class="user-table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Username</th>
+                            <th>Date Joined</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="userTableBody">
+                        <!-- Data will be injected here -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div id="noUsersMsg" style="text-align: center; padding: 2rem; color: var(--text-muted); display: none;">
+                No users registered yet.
+            </div>
+        </div>
+    </div>
+
+    <script src="users.js"></script>
+</body>
+</html>
